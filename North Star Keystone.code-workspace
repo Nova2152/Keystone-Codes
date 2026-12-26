@@ -1,0 +1,18 @@
+<!doctype Html>
+<html lang="en">
+    <head></head>
+    <body>
+        <meta charset="UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>North Star Bakery</title>
+        <picture>
+            <source srcset="logo.webp" type="image/webp">
+            <img src="logo.png" alt="North Star Bakery Logo">
+        </picture>
+            <h1>Welcome to North Star Bakery</h1>       
+            <p>At North Star Bakery, we pride ourselves on crafting the finest baked goods using only the freshest ingredients. From our signature sourdough bread to our delectable pastries, every item is made with love and care.</p>
+            <picture> 
+            <source srcset=""
+            <h2> 
+            </body>
+</html>
