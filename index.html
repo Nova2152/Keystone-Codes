@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="North Star Bakery serves handcrafted breads, pastries, and celebration cakes."
+    />
+    <title>North Star Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#welcome" aria-label="North Star Bakery home">
+        <img class="brand-logo" src="assets/bakery-logo_c.png" alt="" />
+        <span>North Star Bakery</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a class="active" href="#welcome">Welcome</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="welcome" class="welcome hero-section">
+        <div class="hero-copy">
+          <p class="eyebrow">Fresh from our oven, daily</p>
+          <h1>Good mornings start <em>here.</em></h1>
+          <p class="hero-text">
+            Small-batch breads, flaky pastries, and made-to-celebrate cakes,
+            handcrafted with simple ingredients and a little extra care.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Order from our bakery</a>
+            <a class="text-link" href="#about">Our story <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <picture>
+            <source media="(max-width: 620px)" srcset="assets/bakery-feature-small_c.png" />
+            <source media="(max-width: 900px)" srcset="assets/bakery-bread_c.png" />
+            <img src="assets/bakery-storefront_c.png" alt="North Star Bakery storefront filled with fresh bread and pastries" />
+          </picture>
+          <div class="image-label">
+            <span>Today’s bake</span>
+            <strong>Country sourdough</strong>
+          </div>
+        </div>
+        <div class="hours-card">
+          <span class="hours-icon" aria-hidden="true">☀</span>
+          <div>
+            <small>Our doors are open</small>
+            <strong>Tue–Sun · 7am–3pm</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="products-section section">
+        <div class="products-heading">
+          <div>
+            <p class="eyebrow">From the bakery</p>
+            <h2>Our daily <em>favorites.</em></h2>
+          </div>
+          <p>
+            Simple ingredients, thoughtful recipes, and fresh batches made
+            every morning.
+          </p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <figure class="signature-loaf">
+              <img src="assets/bakery-signature-loaf_c.png" alt="North Star Bakery signature loaf" />
+              <figcaption>Signature Loaf</figcaption>
+            </figure>
+            <div class="product-info">
+              <div>
+                <h3>Country Sourdough</h3>
+                <p>A deep-crusted, naturally leavened loaf with an open, airy crumb.</p>
+              </div>
+              <span>$8</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image product-pastry" role="img" aria-label="Fresh morning pastries"></div>
+            <div class="product-info">
+              <div>
+                <h3>Morning Pastry</h3>
+                <p>Golden, flaky pastries filled with seasonal fruit and house-made cream.</p>
+              </div>
+              <span>$4</span>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-image product-cake" role="img" aria-label="Fresh bakery cookies and treats"></div>
+            <div class="product-info">
+              <div>
+                <h3>Bakery Favorites</h3>
+                <p>Fresh cookies, sweet rolls, and seasonal treats selected at the counter.</p>
+              </div>
+              <span>From $42</span>
+            </div>
+          </article>
+        </div>
+        <a class="text-link products-link" href="#contact">Ask about today’s selection <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section id="about" class="about-section section">
+        <div class="about-heading">
+          <p class="eyebrow">Our story</p>
+          <h2>Baked slowly.<br />Shared warmly.</h2>
+        </div>
+        <div class="about-content">
+          <p class="lead">
+            North Star began with an early-morning oven and a simple belief:
+            the best things are made by hand and shared with good company.
+          </p>
+          <p>
+            We mix every loaf, fold every pastry, and decorate every cake in
+            our neighborhood kitchen. Our flour comes from regional mills,
+            our fruit is in season, and our recipes leave room for a little
+            surprise.
+          </p>
+          <div class="values" aria-label="Our values">
+            <div><strong>01</strong><span>Local ingredients</span></div>
+            <div><strong>02</strong><span>Made fresh daily</span></div>
+            <div><strong>03</strong><span>Always handmade</span></div>
+          </div>
+          <div class="welcome-message">
+            <p>A welcome from the bakery</p>
+            <audio controls>
+              <source src="assets/bakery-welcome_c.mp3" type="audio/mpeg" />
+              Your browser cannot play the welcome message. We are North Star Bakery, where every loaf is mixed, shaped, and baked by hand.
+            </audio>
+          </div>
+          <div class="bakery-video">
+            <video controls poster="assets/bakery-feature-large_c.png">
+              <source src="assets/bakery-behind-scenes_c.mp4" type="video/mp4" />
+              Behind the scenes at North Star Bakery: our team mixing dough, shaping loaves, and preparing fresh pastries.
+            </video>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section section">
+        <div class="contact-intro">
+          <p class="eyebrow">Come say hello</p>
+          <h2>Let’s make<br />something <em>sweet.</em></h2>
+          <p>Planning a celebration or dreaming up your weekly bread order? We’d love to hear from you.</p>
+        </div>
+        <form class="contact-form">
+          <div class="field-row">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <div class="field-row">
+            <label>
+              Pickup date
+              <input type="date" name="pickup-date" required />
+            </label>
+            <label>
+              Request type
+              <select name="request-type" required>
+                <option value="" disabled selected>Select a request</option>
+                <option value="pre-order">Pre-order</option>
+                <option value="general-question">General question</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Item details
+            <textarea name="item-details" rows="4" placeholder="Tell us which items, quantities, flavors, or sizes you need..." required></textarea>
+          </label>
+          <label>
+            Allergy notes, if applicable
+            <textarea name="allergy-notes" rows="3" placeholder="List any allergies or dietary needs..."></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Send an inquiry</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact-details">
+          <div>
+            <span>Visit</span>
+            <p>118 North Star Lane<br />Maplewood, MN 55119</p>
+          </div>
+          <div>
+            <span>Call</span>
+            <p>(612) 555-0148</p>
+          </div>
+          <div>
+            <span>Email</span>
+            <p>hello@northstarbakery.com</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#welcome"><img class="brand-logo" src="assets/bakery-logo_c.png" alt="" /> North Star Bakery</a>
+      <p>Made with flour, butter &amp; care.</p>
+      <p>© <span id="year"></span> North Star Bakery</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
